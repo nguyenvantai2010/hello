@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HELLO</title>
+    <style>
+        .article-content {
+            display: none; /* Ẩn nội dung ban đầu */
+            margin-top: 10px;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+
+        .article-title {
+            cursor: pointer;
+            color: blue;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h2 class="article-title" onclick="toggleContent()">HELLO CHỊ HIỀN</h2>
+
+    <div class="article-content" id="content">
+        <p><strong>
+        <p> Chủ nhật tuần này chị hiền rảnh không lên nhà tí chơi</p>
+    </div>
+
+    <script>
+        function toggleContent() {
+            const content = document.getElementById("content");
+            if (content.style.display === "none") {
+                content.style.display = "block";
+            } else {
+                content.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
